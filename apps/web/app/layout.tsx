@@ -2,13 +2,15 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Inner Circle",
-  description: "Personality typing and growth journey",
+  title: "Inner Circle — for au pairs",
+  description:
+    "A quiet companion for your au pair year. Take the quiz, discover your type, join the circle.",
 };
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
+  viewportFit: "cover",
   themeColor: "#EFE6D6",
 };
 
@@ -23,7 +25,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           rel="stylesheet"
         />
       </head>
-      <body className="font-sans antialiased">{children}</body>
+      <body className="has-paper antialiased">{children}</body>
     </html>
   );
 }
